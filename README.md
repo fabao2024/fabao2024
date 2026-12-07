@@ -4,6 +4,14 @@ AI Solutions Architect and enterprise transformation consultant with 15+ years c
 
 I work architecture-led, with hands-on delivery for Applied AI applications, APIs, automation and prototyping.
 
+## Certifications
+
+<a href="https://www.credly.com/badges/063e631a-c099-422a-b3c5-7255558dec06/linked_in_profile"><img src="https://images.credly.com/size/340x340/images/b201a1ef-a02b-4d14-88ce-dd22ab8996ed/blob" alt="SAP Certified - Joule Studio Developer" height="120"></a>
+<a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=BA09FD49C3818B2A39087C91F00162A222C5DE4707BF11AAF0485E0A266936A0"><img src="https://brm-workforce.oracle.com/pdf/certview/images/OCI24AICFA.png" alt="Oracle Cloud Infrastructure 2024 Certified AI Foundations Associate" height="120"></a>
+
+[![Microsoft Certified: Azure AI Fundamentals](https://img.shields.io/badge/Microsoft%20Certified-Azure%20AI%20Fundamentals-0078D4?logo=microsoftazure&logoColor=white)](https://www.linkedin.com/in/fabiopettian-ai/details/certifications/)
+[![Microsoft Certified: Azure Fundamentals (AZ-900)](https://img.shields.io/badge/Microsoft%20Certified-Azure%20Fundamentals%20(AZ--900)-0078D4?logo=microsoftazure&logoColor=white)](https://www.linkedin.com/in/fabiopettian-ai/details/certifications/)
+
 ## What I do
 
 - AI solutions architecture and enterprise modernization
